@@ -319,8 +319,11 @@ Under a `0` review count (`lean`), no reviewer attempt is launched; the orchestr
 ## Validation
 <commands and verifier reports>
 
+## Verifier model overlap
+<per verifier attempt: verified tasks whose builder or repairer used the same underlying model, with the recorded reason; or none>
+
 ## Launch and routing incidents
-<models rejected at launch with the provider's exact message and the fallback used, or none>
+<models or launch settings rejected at launch with the provider's exact message and the fallback or relaunch used, or none>
 
 ## Remaining risks and work not run
 <risks, limitations, or none>
